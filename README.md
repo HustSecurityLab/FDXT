@@ -11,7 +11,7 @@ This repository implements four Conjunctive Searchable Symmetric Encryption (SSE
 | **ODXT** | Original Dynamic Cross-Tags — baseline conjunctive SSE with TSet + XSet |
 | **HDXT** | Hybrid Dynamic Cross-Tags — combines Mitra (single-keyword) and Auhme (conjunctive) sub-schemes |
 | **FDXT** | Forward-secure Dynamic Cross-Tags — counter-based forward security |
-| **SDSSE-CQ** | Structured Dynamic SSE with Conjunctive Queries — uses the [Aura](https://github.com/ZBCccc/Aura) framework |
+| **SDSSE-CQ** | Structured Dynamic SSE with Conjunctive Queries — uses the Aura framework |
 
 ## Prerequisites
 
